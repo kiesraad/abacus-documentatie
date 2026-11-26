@@ -6,7 +6,7 @@ De publieke sleutel van het gemeentelijk stembureau moet worden aangeleverd op h
 
 De publieke sleutel van het **gemeentelijk stembureau** registreer je bij de Kiesraad. Dit doe je nadat je de verkiezing hebt aangemaakt.
 
-- Maak de publieke sleutel aan via de optie **Publieke sleutel registreren**. Het laden van de publieke sleutel kan even duren. Wanneer dit klaar is, klik je op de naam van de sleutel om het crt-bestand op te slaan op de computer.
+- Maak de publieke sleutel aan via de optie **Publieke sleutel registreren**. Het laden van de publieke sleutel kan even duren. Wanneer dit klaar is, klik je op de naam van de sleutel om het CRT-bestand op te slaan op de computer.
 - Upload de sleutel naar het overdrachtsplatform Uitwisseling om de sleutel te registreren. Wanneer je dit hebt gedaan, geef je dat aan in Abacus.
 
 ## Publieke sleutels importeren (CSB)

@@ -19,4 +19,4 @@ Wanneer je bent ingelogd in je account, kun je direct een verkiezing toevoegen. 
 Tot slot controleer je de gegevens en sla je de verkiezing op.
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
-> Let op: zorg ervoor dat het aantal kiesgerechtigden juist is ingevuld voordat de coördinator de zitting begint. Na het openen van de zitting kan dit aantal niet meer worden gewijzigd.
+> Zorg ervoor dat het aantal kiesgerechtigden juist is ingevuld voordat de coördinator de zitting begint. Na het openen van de zitting kan dit aantal niet meer worden gewijzigd.
