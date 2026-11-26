@@ -9,7 +9,8 @@ Naast het toevoegen van de verkiezing en stembureaus voeg je ook (andere) beheer
 3. Als de gebruiker een invoerder is, selecteer je eerst of het account op naam staat of anoniem is. Voor een anoniem account moet de gebruiker bij de eerste keer inloggen diens volledige naam invoeren.
 4. Voer de gebruikersnaam, de volledige naam (behalve bij een anonieme invoerder) en een tijdelijk wachtwoord in. Bij de eerste keer inloggen moet de gebruiker het wachtwoord wijzigen.
 
-> <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
+> <i class="fa-solid fa-circle-exclamation"></i> **Let op**
+> 
 > Het type stembureau dat je selecteert voor de gebruiker geldt voor alle verkiezingen in Abacus. Als bijvoorbeeld voor zowel een Provinciale Statenverkiezing als een waterschapsverkiezing een GSB is toegevoegd, heeft een GSB-gebruiker toegang tot beide verkiezingen.
 
 ## Gebruiker wijzigen of verwijderen
