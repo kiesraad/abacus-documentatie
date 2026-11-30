@@ -25,7 +25,7 @@ Tijdens de installatie zijn er twee snelkoppelingen op het bureaublad geplaatst:
 
 ## Beheren
 
-Als je de Abacus-service wil stoppen of herstarten, zoek en open je **Services** via de zoekfunctie op de werkbalk. Klik op de Abacus-service in de lijst en klik in het veld naast de lijst op <ins>stoppen</ins> of <ins>opnieuw starten</ins>.
+Als je de Abacus-service wil stoppen of herstarten, zoek en open je **Services** via de zoekfunctie in de werkbalk. Klik op de Abacus-service in de lijst en klik in het veld naast de lijst op <ins>stoppen</ins> of <ins>opnieuw starten</ins>.
 
 ## Problemen oplossen
 

@@ -4,7 +4,7 @@ Voordat je Abacus installeert, controleer je of de inhoud van het installatiebes
 
 Je vergelijkt de hashcode van het Abacus-bestand met de hashcode die op de website van de Kiesraad staat. De werkwijze om de hashcode te bepalen hangt af van je besturingssysteem.
 
-Op de website van de Kiesraad vind je de hashcode van Abacus in de toolkit onder *Gebruik ondersteunende software*.
+Op de website van de Kiesraad vind je de hashcode van Abacus op de pagina *Vaststellen van de authenticiteit van Abacus*.
 
 ## Waarom is dit nodig?
 
@@ -49,4 +49,4 @@ De hashcode staat vervolgens onder de opgegeven opdracht. Deze hashcode controle
 
 Klopt de hashcode niet? Controleer eerst of je het juiste installatiebestand met het juiste versienummer gebruikt. Als de bestandsnaam correct is, maar de hashcode nog steeds niet klopt, download het installatiebestand dan nog een keer en probeer het opnieuw.
 
-Als je dit allemaal hebt geprobeerd en de authenticiteit van het installatiebestand nog steeds niet kunt vaststellen, neem dan contact op met de Kiesraad.
+Als je dit allemaal hebt geprobeerd en de authenticiteit van het installatiebestand nog steeds niet kunt vaststellen, neem dan contact op met het Informatiepunt van de Kiesraad.

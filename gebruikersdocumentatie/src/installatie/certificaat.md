@@ -62,7 +62,7 @@ Op de client sluit je eerst de browser. Ga naar het certificaatbestand en voer d
 
 Nu open je de browser en controleer je of het werkt door naar https://[ip-van-Abacus-server] te gaan.
 
-Let op: werkt het nog niet? Herstart de computer dan en open de browser opnieuw en ga naar het IP om te kijken of het werkt. Als het echt niet werkt, kun je het certificaat ook in de browser installeren.
+Let op: werkt het nog niet? Herstart de computer dan en open de browser opnieuw en ga naar het IP om te kijken of het werkt. Als het nog niet werkt, kun je het certificaat ook in de browser installeren.
 
 ## Certificaat installeren op Linux
 
@@ -122,5 +122,5 @@ Als een systeembrede installatie van het beveiligingscertificaat niet werkt, ins
 
 ## Problemen oplossen
 
-- Het kan voorkomen dat de browser op de client een foutmelding geeft nadat het certificaat is geïnstalleerd. Start de browser dan opnieuw. Als dit niet werkt, start je de computer opnieuw op.
-- Als de netwerkconfiguratie wijzigt wanneer Abacus al is gestart, werkt het certificaat mogelijk niet goed meer op Windows. Herstart op de server dan de Abacus-service of start Windows opnieuw op, zodat Abacus het servercertificaat opnieuw kan aanmaken. Op de clients hoef je het certificaat niet opnieuw te installeren.
+- Het kan voorkomen dat de browser op de client een foutmelding geeft, nadat het certificaat is geïnstalleerd. Start de browser dan opnieuw. Als dit niet werkt, start je de computer opnieuw op.
+- Als de netwerkconfiguratie wijzigt wanneer Abacus al is gestart, werkt het certificaat mogelijk niet goed meer op Windows. Herstart dan de Abacus-service op de server of start Windows opnieuw op, zodat Abacus het servercertificaat opnieuw kan aanmaken. Op de clients hoef je het certificaat niet opnieuw te installeren.
