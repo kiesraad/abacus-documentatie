@@ -4,10 +4,10 @@ Voordat de invoer kan beginnen, importeer je alle EML-tellingsbestanden (510b) v
 
 ## Tellingsbestand uploaden
 
-In het statusoverzicht ga je naar **Tellingsbestand GSB importeren** en kies je een bestand om het toe te voegen.
+Ga in het statusoverzicht naar **Tellingsbestand GSB importeren** en kies het bestand dat je wil toevoegen.
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
-> Upload het volledige ZIP-bestand. Dit bevat het EML-bestand met telresultaten, en de digitale handtekening.
+> Upload het volledige ZIP-bestand. Dit bevat het EML-bestand met telresultaten en de digitale handtekening.
 
 ## Tellingsbestand controleren
 
