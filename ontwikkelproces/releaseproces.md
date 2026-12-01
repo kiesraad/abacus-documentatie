@@ -1,5 +1,16 @@
 # Abacus releaseproces
 
+## Feature freeze
+
+- De feature freeze zorgt voor een testbare versie van Abacus, die niet
+  significant aangepast wordt tijdens het testen.
+- Tijdens de feature freeze worden geen nieuwe features gemerged. Overige
+  (bug)fixes worden in overleg meegenomen.
+- Er wordt een release branch aangemaakt voordat features voor een volgende release worden 
+  ontwikkeld of net voordat de release tag wordt gemaakt. Te vroeg branchen zorgt
+  voor overhead doordat elke (bug)fix een backport naar de release branch nodig
+  heeft.
+
 ## Een releasebranch aanmaken
 
 - Maak een branch `release-MAJOR-MINOR` aan, bijvoorbeeld `release-1.1`.
