@@ -11,7 +11,7 @@ Naast het toevoegen van de verkiezing en stembureaus voeg je ook (andere) beheer
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**
 > 
-> Het type stembureau dat je selecteert voor de gebruiker geldt voor alle verkiezingen in Abacus. Als bijvoorbeeld voor zowel een Provinciale Statenverkiezing als een waterschapsverkiezing een GSB is toegevoegd, heeft een GSB-gebruiker toegang tot beide verkiezingen.
+> Het type stembureau dat je selecteert voor de gebruiker geldt voor alle verkiezingen in Abacus. Als bijvoorbeeld voor een Provinciale Statenverkiezing en een waterschapsverkiezing een GSB is toegevoegd, heeft een GSB-gebruiker toegang tot beide verkiezingen.
 
 ## Gebruiker wijzigen of verwijderen
 
