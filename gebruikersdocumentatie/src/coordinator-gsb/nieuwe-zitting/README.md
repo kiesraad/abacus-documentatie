@@ -7,4 +7,4 @@ Als het centraal stembureau hier opdracht voor heeft gegeven, voeg je een nieuwe
 
 ## Benodigdheden
 
-- Net als bij de eerste zitting voer je onder **Details van de zitting** de plaatsnaam, datum en starttijd van de zitting in. Dit kun je op elk moment tijdens de zitting doen. Abacus stuurt je automatisch naar dit scherm als deze gegevens nog niet zijn ingevuld wanneer je de zitting afrondt.
+- Net als bij de eerste zitting voer je onder **Details van de zitting** de plaatsnaam, datum en starttijd van de zitting in. Dit kan je op elk moment tijdens de zitting doen. Abacus stuurt je automatisch naar dit scherm als deze gegevens nog niet zijn ingevuld wanneer je de zitting afrondt.

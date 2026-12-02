@@ -12,7 +12,7 @@ In dit document leggen we uit hoe je Abacus gebruikt als coördinator bij het ge
 
 Na het tellen van de stemmen wordt voor elk stembureau een proces-verbaal ingevuld. De invoerders nemen de cijfers van de processen-verbaal over in Abacus. Als coördinator begeleid je de invoerders en help je bij het oplossen van waarschuwingen, fouten en andere invoerproblemen.
 
-Wanneer alle invoerders klaar zijn, rond je de invoerfase af en kun je het proces-verbaal samen met het EML-tellingsbestand downloaden in Abacus.
+Wanneer alle invoerders klaar zijn, rond je de invoerfase af en kan je het proces-verbaal samen met het EML-tellingsbestand downloaden in Abacus.
 
 Als het centraal stembureau hier opdracht toe geeft, voeg je een nieuwe zitting toe en voer je de onderzoeksbevindingen in. Als er naar aanleiding van het onderzoek gewijzigde telresultaten zijn, zorg je dat het corrigendum twee keer wordt ingevoerd door twee verschillende invoerders. Deze zitting rond je op dezelfde manier af als de eerste zitting.
 
