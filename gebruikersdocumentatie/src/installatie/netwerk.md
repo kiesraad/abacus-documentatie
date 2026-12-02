@@ -25,7 +25,6 @@ Nu zorg je dat het netwerk airgapped is en er geen internetverbindingen mogelijk
 
 - Installeer op elke computer de meest recente updates van het besturingssysteem voordat je de verbinding met het internet verbreekt.
 - Zorg dat alle aanwezige draadloze communicatiemodules zoals wifi en bluetooth zijn gedeactiveerd, ook op de printer.
-- Op de computers zet je de wifi-functie uit zodat er geen internetverbinding kan worden gemaakt.
 - Zorg dat de datum en tijd van alle computers kloppen. Als de datum en tijd afwijken, kan dit onder andere leiden tot problemen met inloggen.
 
 ## Statische IP-adressen
