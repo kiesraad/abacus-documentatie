@@ -1,6 +1,6 @@
 # Back-ups van de database
 
-Abacus biedt de mogelijkheid om back-ups te maken van de database. Hiermee kun je dataverlies voorkomen.
+Abacus biedt de mogelijkheid om back-ups te maken van de database. Hiermee kan je dataverlies voorkomen.
 
 ## Back-up maken
 
@@ -27,4 +27,4 @@ Als je een back-up wil terugzetten, doe je dit door het bestand vanuit de back-u
 - Back-upbestanden hebben de naam `db_backup_[datum-tijd].sqlite`. Kopieer het back-upbestand dat je wil terugzetten naar de gegevensmap.
 - Wijzig de naam van het back-upbestand naar `db.sqlite`. Nu heb je de back-up teruggezet.
 
-Daarna kun je Abacus weer starten en verdergaan met de invoer.
+Daarna kan je Abacus weer starten en verdergaan met de invoer.
