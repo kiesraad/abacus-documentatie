@@ -7,4 +7,4 @@ Als de details van de zitting nog niet zijn ingevoerd, doe je dit nu. Daarna ga 
 - PDF-document met het proces-verbaal
 - EML- en CSV-bestanden met digitale telresultaten, en een digitale handtekening van het EML-bestand
 
-Je invoer is nu afgerond. Als je toch nog iets wil wijzigen kun je de invoer ook hervatten.
+Je invoer is nu afgerond. Als je toch nog iets wil wijzigen, kun je de invoer ook hervatten.

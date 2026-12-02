@@ -1,6 +1,6 @@
 # Verschil tussen eerste en tweede invoer
 
-Wanneer een stembureau twee keer is ingevoerd, kan er een verschil zijn tussen de eerste en tweede invoer. Op het statusoverzicht zie je dit bovenaan staan.
+Wanneer een stembureau twee keer is ingevoerd, kan er een verschil zijn tussen de eerste en tweede invoer. Deze melding zie je dan bovenaan het statusoverzicht.
 
 Controleer welke invoer overeenkomt met het proces-verbaal. Kies de correcte invoer, of bewaar geen van beide invoeren als ze allebei niet overeenkomen met het proces-verbaal.
 
@@ -12,7 +12,7 @@ Je kunt er ook voor kiezen om de afwijkende invoer niet helemaal opnieuw te late
 
 Bij het herstel worden de velden met verschillen leeggemaakt. Deze velden worden gemarkeerd met een waarschuwing. De invoerder moet de ontbrekende velden opnieuw overnemen van het papier, en krijgt niet te zien of de nieuwe invoer afwijkt ten opzichte van de andere. Zo blijven de invoeren onafhankelijk van elkaar. Komt de herstelde invoer na de correctie nog steeds niet overeen met de bewaarde invoer, dan moet je de verschillen opnieuw oplossen.
 
-De invoer herstellen is alleen mogelijk als de invoer die bewaard wordt zelf geen fouten bevat.
+Een invoer herstellen is alleen mogelijk als de bewaarde invoer geen fouten bevat.
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
-> Als na de tweede invoer blijkt dat er waarschijnlijk fouten in het papieren proces-verbaal zijn gemaakt, kun je de niet-kloppende invoer niet laten herstellen door de oorspronkelijke invoerder. Laat eerst het papieren proces-verbaal controleren. De invoer wordt verwijderd.
+> Als na de tweede invoer blijkt dat er waarschijnlijk fouten in het papieren proces-verbaal zijn gemaakt, kun je de niet-kloppende invoer niet laten herstellen door de oorspronkelijke invoerder. Laat eerst het papieren proces-verbaal controleren. Klopt dit niet? Dan moet de invoer worden verwijderd.

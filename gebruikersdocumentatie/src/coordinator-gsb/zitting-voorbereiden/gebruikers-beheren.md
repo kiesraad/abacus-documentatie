@@ -8,7 +8,7 @@ Als coördinator kun je gebruikers toevoegen, wijzigen of verwijderen. Kies hier
 - Voer de gebruikersnaam, de volledige naam (behalve bij een anonieme invoerder) en een tijdelijk wachtwoord in. Bij de eerste keer inloggen moet de gebruiker het wachtwoord wijzigen.
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
-> Je kunt alleen invoerders beheren. Alleen een beheerder kan ook accounts met de rol van beheerder of coördinator beheren.
+> Je kunt alleen invoerders beheren. De beheerder kan ook accounts met de rol van beheerder of coördinator beheren.
 >
 > De invoerder heeft toegang tot alle verkiezingen die je als coördinator in Abacus ziet.
 
