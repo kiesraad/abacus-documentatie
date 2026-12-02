@@ -24,7 +24,7 @@ Voer vervolgens de volgende opdracht uit, waarbij `[versie]` de versie is van he
 certutil -hashfile abacus-windows-setup-[versie].exe SHA256
 ```
 
-De hashcode staat onder de opgegeven opdracht. Deze hashcode controleer je met de hashcode die op de website van de Kiesraad staat. Als de hashcode identiek is, kun je Abacus installeren.
+De hashcode staat onder de opgegeven opdracht. Deze hashcode controleer je met de hashcode die op de website van de Kiesraad staat. Als de hashcode identiek is, kan je Abacus installeren.
 
 ![De opdracht en de uitvoer in de opdrachtprompt](./img/opdrachtprompt-certutil.png)  
 *Dit is een voorbeeld van de hashcode in de opdrachtprompt*
@@ -40,7 +40,7 @@ Voor Linux gebruik je de opdracht `sha256sum` in een terminal.
 sha256sum abacus-linux-[versie].tar.gz
 ```
 
-De hashcode staat vervolgens onder de opgegeven opdracht. Deze hashcode controleer je met de hashcode die op de website van de Kiesraad staat. Als de hashcode identiek is, kun je Abacus installeren.
+De hashcode staat vervolgens onder de opgegeven opdracht. Deze hashcode controleer je met de hashcode die op de website van de Kiesraad staat. Als de hashcode identiek is, kan je Abacus installeren.
 
 ![De hashcode in Linux](./img/linux-sha256sum.png) 
 *Dit is een voorbeeld van de hashcode in de terminal*
@@ -49,4 +49,4 @@ De hashcode staat vervolgens onder de opgegeven opdracht. Deze hashcode controle
 
 Klopt de hashcode niet? Controleer eerst of je het juiste installatiebestand met het juiste versienummer gebruikt. Als de bestandsnaam correct is, maar de hashcode nog steeds niet klopt, download het installatiebestand dan nog een keer en probeer het opnieuw.
 
-Als je dit allemaal hebt geprobeerd en de authenticiteit van het installatiebestand nog steeds niet kunt vaststellen, neem dan contact op met het Informatiepunt van de Kiesraad.
+Als je dit allemaal hebt geprobeerd en de authenticiteit van het installatiebestand nog steeds niet kan vaststellen, neem dan contact op met het Informatiepunt van de Kiesraad.

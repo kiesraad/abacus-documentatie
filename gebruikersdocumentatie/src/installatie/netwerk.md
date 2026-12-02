@@ -30,7 +30,7 @@ Nu zorg je dat het netwerk airgapped is en er geen internetverbindingen mogelijk
 
 ## Statische IP-adressen
 
-Geef alle computers een vast (statisch) IP-adres, zodat je ze altijd kunt identificeren. In onderstaand voorbeeld worden IP-adressen in de reeks `192.168.1.0/24` gebruikt.
+Geef alle computers een vast (statisch) IP-adres, zodat je ze altijd kan identificeren. In onderstaand voorbeeld worden IP-adressen in de reeks `192.168.1.0/24` gebruikt.
 
 ### Op Windows
 
@@ -38,7 +38,7 @@ Geef alle computers een vast (statisch) IP-adres, zodat je ze altijd kunt identi
 - Klik met de rechtermuisknop op de ethernetverbinding en selecteer **Eigenschappen**.
 - Selecteer de regel **Network Protocol Version 4 (TCP/IPv4)** en selecteer weer **Eigenschappen**.
 - Selecteer **Het volgende IP-adres gebruiken:** en voer het IP-adres in. Elke computer geef je een eigen IP-adres, bijvoorbeeld `192.168.1.101`, `192.168.1.102`, enzovoort.
-- Als je op het subnetmasker klikt wordt automatisch `255.255.255.0` ingevuld, dit kun je zo laten. Bevestig dit en sluit de vensters.
+- Als je op het subnetmasker klikt wordt automatisch `255.255.255.0` ingevuld, dit kan je zo laten. Bevestig dit en sluit de vensters.
 
 ![Een statisch IP-adres instellen in Windows](./img/statisch-IP-windows.png)
 
@@ -54,7 +54,7 @@ Als je wil dat het statische IP-adres ingesteld blijft wanneer je opnieuw opstar
 
 ## Testen
 
-Zorg dat Abacus op de server draait en het beveiligingscertificaat is geïnstalleerd. Open vervolgens de browser op je client en ga naar het IP-adres van de Abacus-server om te testen of de browser verbinding maakt. Maak ook een bladwijzer in de browser zodat je Abacus snel weer kunt openen. Dit doe je voor alle client-computers.
+Zorg dat Abacus op de server draait en het beveiligingscertificaat is geïnstalleerd. Open vervolgens de browser op je client en ga naar het IP-adres van de Abacus-server om te testen of de browser verbinding maakt. Maak ook een bladwijzer in de browser zodat je Abacus snel weer kan openen. Dit doe je voor alle client-computers.
 
 ## Meer informatie
 
