@@ -13,4 +13,4 @@ Upload twee bestanden naar het overdrachtsplatform:
 - het ZIP-bestand **Definitieve documenten**
 - het ZIP-bestand **Resultaat_[verkiezing]** dat je vindt in het ZIP-bestand **Vaststelling uitslag**
 
-In het overzicht van de zitting kun je de zetelverdeling en invoer nogmaals bekijken. Mocht het nodig zijn, dan kun je de invoer hervatten.
+In het overzicht van de zitting kan je de zetelverdeling en invoer nogmaals bekijken. Mocht het nodig zijn, dan kan je de invoer hervatten.
