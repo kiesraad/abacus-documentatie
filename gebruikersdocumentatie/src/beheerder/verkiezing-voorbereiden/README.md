@@ -1,6 +1,6 @@
 # Verkiezing toevoegen en beheren
 
-Met Abacus ga je nu bestanden toevoegen en gegevens invullen voor de verkiezing die je wilt toevoegen.
+In Abacus ga je nu bestanden importeren en gegevens invullen voor de verkiezing die je wilt toevoegen.
 
 ## Benodigdheden
 
