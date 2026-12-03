@@ -1,6 +1,6 @@
 # Fouten en waarschuwingen
 
-Tijdens de invoer kun je te maken hebben met fouten of waarschuwingen.
+Tijdens de invoer kan je te maken hebben met fouten of waarschuwingen.
 
 Een **waarschuwing** wijst op opmerkelijke aantallen in het papieren proces-verbaal. Dit betekent niet per definitie dat je iets moet aanpassen. Het proces-verbaal kan dan nog steeds correct zijn, maar het is wel goed om dit te onderzoeken.
 
