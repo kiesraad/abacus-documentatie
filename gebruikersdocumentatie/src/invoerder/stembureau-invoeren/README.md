@@ -1,6 +1,6 @@
 # Stembureau invoeren
 
-Het invoeren van een stembureau betekent dat je het papieren proces-verbaal precies overneemt in Abacus, zodat er een exacte digitale kopie van de resultaten is. De invoer wordt twee keer gedaan door twee verschillende invoerders. In de volgende stappen lees je hoe je een stembureau invoert en hoe je omgaat met fouten en waarschuwingen tijdens de invoer en bij het afronden.
+Het invoeren van een stembureau betekent dat je het papieren proces-verbaal precies overneemt in Abacus, zodat er een exacte digitale kopie van de resultaten is. De invoer wordt door twee verschillende invoerders gedaan. In de volgende stappen lees je hoe je een stembureau invoert en hoe je omgaat met fouten en waarschuwingen tijdens de invoer en bij het afronden.
 
 ## Benodigdheden
 
