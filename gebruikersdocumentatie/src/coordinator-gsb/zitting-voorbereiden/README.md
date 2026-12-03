@@ -7,7 +7,7 @@ In het menu selecteer je de verkiezing. Je ziet dan een overzicht van de zitting
 ## Eerst doen
 
 - Zorg dat je het **aantal kiesgerechtigden** weet als dit aantal nog niet (juist) is ingevoerd. Je kan dit in het overzicht van de verkiezing wijzigen. Klik op de rij met kiesgerechtigden, wijzig het aantal en sla de wijziging op.
-- Zorg dat je de **lijst met stembureaus** hebt als die nog niet is toegevoegd, of voor de juiste gegevens om de stembureaus handmatig toe te voegen of te wijzigen.
+- Zorg dat je de **lijst met stembureaus** hebt als die nog niet is toegevoegd, of zorg dat je de juiste stembureaugegevens hebt zodat je de stembureaus handmatig kan toevoegen of wijzigen.
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**
 >
