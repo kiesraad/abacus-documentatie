@@ -14,7 +14,7 @@ Als je inlogt, kan je direct een verkiezing toevoegen. Als er al een verkiezing 
 
 4. Als je een EML-bestand met de **stembureaus** (EML 110b) hebt, voeg je die toe. Je kan deze stap ook overslaan en de stembureaus later toevoegen.
 5. Kies het **type stemopneming**: *centrale stemopneming (CSO)* of *decentrale stemopneming (DSO)*.
-6. Voer het **aantal kiesgerechtigden** in. Mogelijk is dit aantal al ingelezen uit het EML-bestand met de stembureaus (EML 110b).
+6. Voer het **aantal kiesgerechtigden** in. Is dit aantal al ingelezen uit het EML-bestand met de stembureaus (EML 110b)? Controleer dan of het aantal kiesgerechtigden correct is.
 
 Tot slot controleer je de gegevens en sla je de verkiezing op.
 
