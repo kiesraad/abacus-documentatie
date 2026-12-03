@@ -23,6 +23,7 @@
   - [Installeren op Windows](./installatie/windows.md)
   - [Installeren op Linux](./installatie/linux.md)
   - [Beveiligingscertificaat](./installatie/certificaat.md)
+  - [Installatie testen](./installatie/testen.md)
   - [Starten met lege database](./installatie/lege-database.md)
   - [Abacus verwijderen](./installatie/verwijderen.md)
   - [Systeemvereisten](./installatie/systeemvereisten.md)
