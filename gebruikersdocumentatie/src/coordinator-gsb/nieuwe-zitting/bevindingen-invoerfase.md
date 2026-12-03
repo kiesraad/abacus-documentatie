@@ -6,7 +6,7 @@ Neem de bevindingen over zoals ze in het corrigendum zijn opgeschreven en sla he
 
 ![Bevindingen van onderzoeken invullen](./img/onderzoek-bevindingen.png)
 
-In het overzicht van de onderzoeken zie je wat je moet doen en de status van elk onderzoek. Zijn de telresultaten niet gewijzigd, dan hoef je niets meer te doen. Zijn er wel nieuwe telresultaten, dan laat je het corrigendum twee keer door twee verschillende invoerders overnemen in Abacus.
+In het overzicht van de onderzoeken zie je wat je moet doen en de status van elk onderzoek. Zijn de telresultaten niet gewijzigd, dan hoef je niets meer te doen. Zijn er wel nieuwe telresultaten, dan laat je het corrigendum door twee verschillende invoerders overnemen in Abacus.
 
 ## Zitting afronden
 
