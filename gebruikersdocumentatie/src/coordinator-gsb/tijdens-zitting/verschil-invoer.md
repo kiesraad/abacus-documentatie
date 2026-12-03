@@ -12,7 +12,5 @@ Je kan er ook voor kiezen om de afwijkende invoer niet helemaal opnieuw te laten
 
 Bij het herstel worden de velden met verschillen leeggemaakt. Deze velden worden gemarkeerd met een waarschuwing. De invoerder moet de ontbrekende velden opnieuw overnemen van het papier, en krijgt niet te zien of de nieuwe invoer afwijkt ten opzichte van de als correct gemarkeerde invoer. Zo blijven de invoeren onafhankelijk van elkaar. Komt de als correct gemarkeerde invoer na de correctie nog steeds niet overeen met de bewaarde invoer, dan moet je de verschillen opnieuw oplossen.
 
-Een invoer herstellen is alleen mogelijk als de bewaarde invoer geen fouten bevat.
-
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
 > Als na de tweede invoer blijkt dat er waarschijnlijk fouten in het papieren proces-verbaal zijn gemaakt, kan je de niet-kloppende invoer niet laten herstellen door de oorspronkelijke invoerder. Laat eerst het papieren proces-verbaal controleren. Klopt dit niet? Dan moet de invoer worden verwijderd.
