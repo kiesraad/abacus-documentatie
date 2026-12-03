@@ -12,7 +12,5 @@ Je kan er ook voor kiezen om de afwijkende invoer niet helemaal opnieuw te laten
 
 Bij een herstel worden de velden met verschillen leeggemaakt. Deze velden worden gemarkeerd met een waarschuwing. De invoerder moet de ontbrekende velden opnieuw overnemen van het papier, en krijgt niet te zien of de nieuwe invoer afwijkt ten opzichte van de als correct gemarkeerde invoer. Zo blijven de invoeren onafhankelijk van elkaar. Komt de herstelde invoer na de correctie nog steeds niet overeen met de als correct gemarkeerde invoer, dan moet je de verschillen opnieuw oplossen.
 
-Een invoer herstellen is alleen mogelijk als de bewaarde invoer geen fouten bevat.
-
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
 > De optie om te herstellen is alleen mogelijk voor handmatige invoer. Als de geïmporteerde digitale invoer uit het GSB-tellingsbestand afwijkt van het papieren proces-verbaal, kan dit niet worden hersteld in Abacus. Dan is een tweede handmatige invoer nodig vanaf het papieren proces-verbaal.
