@@ -29,4 +29,4 @@ Als je in een gemeente met *decentrale stemopname (DSO)* werkt, kan het voorkome
 
 - Aan het begin van de invoer geef je aan dat je twee documenten hebt. Controleer of de extra pagina **Controles en correcties** als tweede pagina in het proces-verbaal is ingevoegd en neem de vinkjes over in Abacus.
 - Voer eerst het hele proces-verbaal in, maar sla bij de laatste stap de invoer nog niet op.
-- Pak nu het corrigendum en neem de gewijzigde telresultaten over. Klik links op de juiste pagina en vul de gewijzigde vinkvragen of getallen in. Sla de invoer op nadat je alle wijzigingen hebt doorgevoerd.
+- Pak nu het corrigendum en neem de gewijzigde telresultaten over. Klink links op de eerste pagina met gewijzigde vinkvragen of getallen en voer deze wijzigingen door. Sla de invoer op, nadat je dit voor alle pagina's met wijzigingen hebt doorgevoerd.
