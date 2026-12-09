@@ -46,6 +46,8 @@ Dit zijn alle foutmeldingen en waarschuwingen die je kunt tegenkomen tijdens de 
 
 ### F.201: Het aantal stempassen + volmachten + kiezerspassen is kleiner of groter dan het totaal aantal toegelaten kiezers
 
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: A, B, C en D*
+
 > Invoerder: **Controleer je antwoorden**
 
 > Coördinator: **A, B en C tellen niet op tot D**  
@@ -54,9 +56,9 @@ Dit zijn alle foutmeldingen en waarschuwingen die je kunt tegenkomen tijdens de 
 > - Zo ja: herstel op papier de optelfout door bij D het juiste getal in te vullen.
 > - Zo nee: tel de stembiljetten en het aantal toegelaten kiezers opnieuw tot de fout gevonden is, of alles één keer herteld is.
 
-Gemarkeerde velden: A, B, C en D
-
 ### F.202 (Als F.204 niet getoond wordt): E.1 t/m E.n tellen niet op naar E
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: E.1 t/m E.n en E*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -66,9 +68,9 @@ Gemarkeerde velden: A, B, C en D
 > - Zo ja: herstel op papier de optelfout door bij E en H de juiste getallen in te vullen.
 > - Zo nee: tel de stembiljetten en het aantal toegelaten kiezers opnieuw tot de fout gevonden is, of alles één keer herteld is.
 
-Gemarkeerde velden: E.1 t/m E.n en E
-
 ### F.203 (Als F.204 niet getoond wordt): Het aantal stemmen op kandidaten + blanco stemmen + ongeldige stemmen is kleiner of groter dan het totaal aantal uitgebrachte stemmen
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: E, F, G en H*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -78,9 +80,9 @@ Gemarkeerde velden: E.1 t/m E.n en E
 > - Zo ja: herstel op papier de optelfout door bij H het juiste getal in te vullen.
 > - Zo nee: tel de stembiljetten en het aantal toegelaten kiezers opnieuw tot de fout gevonden is, of alles één keer herteld is.
 
-Gemarkeerde velden: E, F, G en H
-
 ### F.204: De som van lijsttotalen (E.1 t/m E.n) is groter dan 0 en E is leeg of 0
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: E*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -90,9 +92,9 @@ Gemarkeerde velden: E, F, G en H
 > - Zo ja: herstel op papier de optelfout door bij E en E.1 t/m E.n de juiste getallen in te vullen.
 > - Zo nee: tel de stembiljetten en het aantal toegelaten kiezers opnieuw tot de fout gevonden is, of alles één keer herteld is.
 
-Gemarkeerd veld: E
-
 ### F.301: Vergelijk D en H: het vakje *D en H zijn gelijk* is aangevinkt, maar D is niet gelijk aan H
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -102,33 +104,33 @@ Gemarkeerd veld: E
 > - Controleer ook of er een onverklaard verschil ontstaat.
 > - Pas zo nodig rubriek 3.3.2 (eerste zitting) of 2.3.2 (volgende zitting) aan, en volg de instructies over hertellen die daar staan.
 
-Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"
-
 ### F.302: Vergelijk D en H: het vakje *H is groter dan D* is aangevinkt, maar H is kleiner dan of gelijk aan D
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"*
 
 > Invoerder: **Controleer je antwoorden**
 
 > Coördinator: **Het getal dat is ingevuld bij H is niet groter dan D**
 
-Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"
-
 ### F.303: Vergelijk D en H: het vakje *H is kleiner dan D* is aangevinkt, maar H is groter dan of gelijk aan D
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"*
 
 > Invoerder: **Controleer je antwoorden**
 
 > Coördinator: **Het getal dat is ingevuld bij H is niet kleiner dan D**
 
-Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"
-
 ### F.304: Vergelijk D en H: er zijn meerdere vakjes aangevinkt of er is geen enkel vakje aangevinkt
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"*
 
 > Invoerder: **Controleer je antwoorden**
 
 > Coördinator: **Deze vraag moet precies één antwoord hebben**
 
-Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"
-
 ### F.305: Als D gelijk is aan H: I en/of J zijn ingevuld
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: I en/of J (als ingevuld)*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -137,9 +139,9 @@ Gemarkeerd veld: foutmelding op 3.3.1 "Vergelijk D en H"
 >
 > - Herstel de fout door op papier I en/of J leeg te (laten) maken.
 
-Gemarkeerd veld: I en/of J (als ingevuld)
-
 ### F.306: Als H groter is dan D: I is kleiner of groter dan H - D
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: I*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -149,9 +151,9 @@ Gemarkeerd veld: I en/of J (als ingevuld)
 > - Controleer ook of het verschil nog volledig verklaard is.
 > - Pas zo nodig rubriek 3.3.2 (eerste zitting) of 2.3.2 (volgende zitting) aan, en volg de instructies over hertellen die daar staan.
 
-Gemarkeerd veld: I
-
 ### F.307: Als H groter is dan D: J is ingevuld
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: I, J*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -161,9 +163,9 @@ Gemarkeerd veld: I
 > - Controleer ook of het verschil nog volledig verklaard is.
 > - Pas zo nodig rubriek 3.3.2 (eerste zitting) of 2.3.2 (volgende zitting) aan, en volg de instructies over hertellen die daar staan.
 
-Gemarkeerd veld: I, J
-
 ### F.308: Als H kleiner is dan D: J is kleiner of groter dan D - H
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: J*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -173,9 +175,9 @@ Gemarkeerd veld: I, J
 > - Controleer ook of het verschil nog volledig verklaard is.
 > - Pas zo nodig rubriek 3.3.2 (eerste zitting) of 2.3.2 (volgende zitting) aan, en volg de instructies over hertellen die daar staan.
 
-Gemarkeerd veld: J
-
 ### F.309: Als H kleiner is dan D: I is ingevuld
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: I, J*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -185,27 +187,27 @@ Gemarkeerd veld: J
 > - Controleer ook of het verschil nog volledig verklaard is.
 > - Pas zo nodig rubriek 3.3.2 (eerste zitting) of 2.3.2 (volgende zitting) aan, en volg de instructies over hertellen die daar staan.
 
-Gemarkeerd veld: I, J
-
 ### F.310: D is kleiner of groter dan H en bij de verklaring voor het verschil is niks aangevinkt of zijn 'ja' en 'nee' aangevinkt
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: foutmelding op 3.2.3 (eerste zitting) of 2.3.2 (volgende zitting)*
 
 > Invoerder: **Controleer je antwoorden**
 
 > Coördinator: **Deze vraag moet precies één antwoord hebben**
 > Bij vraag 3.2.3 (eerste zitting) of 2.3.2 (volgende zitting) moet één antwoord gekozen worden.
 
-Gemarkeerd veld: foutmelding op 3.2.3 (eerste zitting) of 2.3.2 (volgende zitting)
-
 ### F.313: D is gelijk aan H en bij de verklaring voor het verschil is 'ja' en/of 'nee' aangevinkt
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: foutmelding op 3.2.3 (eerste zitting) of 2.3.2 (volgende zitting)*
 
 > Invoerder: **Controleer je antwoorden**
 
 > Coördinator: **Deze vraag moet overgeslagen worden**  
 > D en H zijn gelijk, dus er is geen onverklaard verschil. Vraag 3.2.3 (eerste zitting) of 2.3.2 (volgende zitting) moet overgeslagen worden.
 
-Gemarkeerd veld: foutmelding op 3.2.3 (eerste zitting) of 2.3.2 (volgende zitting)
-
 ### F.401: Er zijn stemmen op kandidaten (of het lijsttotaal van corresponderende E.x is groter dan 0) en het totaal aantal stemmen op een lijst is leeg of 0
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: totaal van de lijst*
 
 > Invoerder: **Controleer het totaal van de lijst. Is dit veld op het papieren proces-verbaal ook leeg? Dan kan je verdergaan**
 
@@ -215,8 +217,6 @@ Gemarkeerd veld: foutmelding op 3.2.3 (eerste zitting) of 2.3.2 (volgende zittin
 >
 > - Zo ja: corrigeer de optelfout op het papieren proces-verbaal.
 > - Zo nee: onderzoek wat er fout is gegaan en tel zo nodig de stembiljetten en het aantal toegelaten kiezers opnieuw. Begin bij deze lijst, en hertel tot de fout gevonden is, of alles één keer herteld is.
-
-Gemarkeerde velden: totaal van de lijst
 
 ### F.402 (als F.401 niet getoond wordt): het totaal aantal stemmen op een lijst is kleiner of groter dan de som van het aantal stemmen op de kandidaten van die lijst
 
@@ -233,6 +233,8 @@ Gemarkeerde velden: totaal van de lijst
 
 ### F.403 (als F.401 niet getoond wordt): het totaal aantal stemmen op een lijst komt niet overeen met het lijsttotaal van de corresponderende E.x
 
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: totaal van de lijst*
+
 > Invoerder: **Controleer het totaal van de lijst**  
 > Als het totaal overeenkomt met het papieren proces-verbaal, controleer dan ook de waarde bij E.{x} bij *Aantal kiezers en stemmen*.
 
@@ -241,11 +243,11 @@ Gemarkeerde velden: totaal van de lijst
 > - Controleer wat er fout is gegaan in rubriek 3.2 (eerste zitting) of 2.2 (volgende zitting) en herstel de fout.
 > - Pas zo nodig rubriek 3.3.2 (eerste zitting) of 2.3.2 (volgende zitting) aan, en volg de instructies over hertellen die daar staan.
 
-Gemarkeerde velden: totaal van de lijst
-
 ## Waarschuwingen
 
 ### W.001: Bij tweede invoer: niet alle ingevoerde waardes van de tweede invoer zijn gelijk aan die van de eerste invoer
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: alle velden met een verschil*
 
 > Invoerder: **Extra controle nodig**  
 > De gemarkeerde velden zijn anders dan in de eerste invoer.
@@ -253,9 +255,10 @@ Gemarkeerde velden: totaal van de lijst
 > Coördinator: W.001 is er alleen voor invoerders  
 > Voor de coördinator hebben we het scherm 'verschillen oplossen'.
 
-Gemarkeerde velden: alle velden met een verschil
-
 ### W.002 (bij correctie): de coördinator heeft velden leeggemaakt die opnieuw ingevuld moeten worden
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: alle velden die door de coördinator zijn leeggemaakt*
+
 
 > Invoerder: **Verschil met andere invoer. Nieuwe invoer nodig**  
 > Een coördinator heeft beide invoeren vergeleken, en aangegeven dat in deze invoer fouten zijn gemaakt. Neem de gemarkeerde velden opnieuw over van het papieren proces-verbaal.  
@@ -265,9 +268,10 @@ Gemarkeerde velden: alle velden met een verschil
 > Coördinator: W.002 is er alleen voor invoerders  
 > Voor de coördinator hebben we het scherm 'verschillen oplossen'.
 
-Gemarkeerde velden: alle velden die door de coördinator zijn leeggemaakt
 
 ### W.201: Het aantal blanco stemmen is groter dan of gelijk aan 3% van het totaal aantal uitgebrachte stemmen
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: F*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -276,9 +280,9 @@ Gemarkeerde velden: alle velden die door de coördinator zijn leeggemaakt
 > - Hertel de blanco stemmen of geef een verklaring voor het hoge aantal.
 > - Geef in elk geval aan wat je hebt gedaan in het proces-verbaal van het GSB (rubriek 1.2).
 
-Gemarkeerd veld: F
-
 ### W.202: Het aantal ongeldige stemmen is groter dan of gelijk aan 3% van het totaal aantal uitgebrachte stemmen
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: G*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -287,9 +291,9 @@ Gemarkeerd veld: F
 > - Hertel de ongeldige stemmen of geef een verklaring voor het hoge aantal.
 > - Geef in elk geval aan wat je hebt gedaan in het proces-verbaal van het GSB (rubriek 1.2).
 
-Gemarkeerd veld: G
-
 ### W.203: Het verschil tussen het totaal aantal toegelaten kiezers en het totaal aantal uitgebrachte stemmen is groter dan of gelijk aan 2% en groter dan of gelijk aan 15
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerde velden: D en H*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -300,9 +304,9 @@ Gemarkeerd veld: G
 > - Verklaar in het proces-verbaal van het GSB (rubriek 1.2) zo goed mogelijk wat de oorzaak van de opmerkelijke uitkomst is.
 > - Schrijf ook op welke stappen het GSB heeft gezet om deze te hertellen en onderzoeken.
 
-Gemarkeerde velden: D en H
-
 ### W.204: Het totaal aantal uitgebrachte stemmen is leeg of 0
+
+<i class="fa-solid fa-eye"></i> *Gemarkeerd veld: H*
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -311,5 +315,3 @@ Gemarkeerde velden: D en H
 >
 > - Zo ja: verklaar in het proces-verbaal van het GSB (rubriek 1.2) waarom in dit stembureau geen stemmen zijn uitgebracht.
 > - Zo nee: verwijder het stembureau uit Abacus. Het proces-verbaal moet niet ingevoerd worden.
-
-Gemarkeerd veld: H
