@@ -1,13 +1,13 @@
 # Telling gemeentelijk stembureau importeren
 
-Voordat de invoer kan beginnen, importeer je alle EML-tellingsbestanden (510b) van de gemeentelijk stembureaus in de lijst. Van het centraal stembureau heb je instructies gekregen waarmee je de bestanden kunt downloaden. Zet ze op de Abacus-werkplek van de coördinator.
+Voordat de invoer kan beginnen, importeer je alle EML-tellingsbestanden (510b) van de gemeentelijk stembureaus in de lijst. Van het centraal stembureau heb je instructies gekregen waarmee je de bestanden kan downloaden. Zet ze op de Abacus-werkplek van de coördinator.
 
 ## Tellingsbestand uploaden
 
-In het statusoverzicht ga je naar **Tellingsbestand GSB importeren** en kies je een bestand om het toe te voegen.
+Ga in het statusoverzicht naar **Tellingsbestand GSB importeren** en kies het bestand dat je wil toevoegen.
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
-> Upload het volledige ZIP-bestand. Dit bevat het EML-bestand met telresultaten, en de digitale handtekening.
+> Upload het volledige ZIP-bestand. Dit bevat het EML-bestand met telresultaten en de digitale handtekening.
 
 ## Tellingsbestand controleren
 
