@@ -10,7 +10,7 @@ Controleer of je het papieren proces-verbaal goed hebt overgenomen en herstel ev
 >
 > Je mag het papieren proces-verbaal nooit aanpassen, ook niet als je fouten ziet. Neem de invoer precies over zoals het op het papier staat.
 
-Als alles klopt, vink je aan dat je de invoer hebt gecontroleerd met het papier en correct hebt overgenomen. Je kunt doorgaan naar de volgende pagina.
+Als alles klopt, vink je aan dat je de invoer hebt gecontroleerd met het papier en correct hebt overgenomen. Je kan doorgaan naar de volgende pagina.
 
 In het algemeen geldt: als je niet zeker weet wat je moet doen, overleg dan met je coördinator.
 
@@ -25,7 +25,7 @@ Controleer of je het papieren proces-verbaal goed hebt overgenomen en herstel ev
 >
 > Je mag het papieren proces-verbaal nooit aanpassen, ook niet als je fouten ziet. Neem de invoer precies over zoals het op het papier staat.
 
-Klopt je invoer, maar is de fout of waarschuwing nog zichtbaar? Bespreek dit dan met je coördinator. Daarna zet je het vinkje aan en kun je de invoer afronden.
+Klopt je invoer, maar is de fout of waarschuwing nog zichtbaar? Bespreek dit dan met je coördinator. Daarna zet je het vinkje aan en kan je de invoer afronden.
 
 ![Een voorbeeld van een fout en een waarschuwing bij Controleren en opslaan](./img/inv-contr-fouten.png)  
 *Een voorbeeld van een fout en een waarschuwing bij Controleren en opslaan*

@@ -1,6 +1,6 @@
 # Foutcodes CSB
 
-Dit zijn alle foutmeldingen en waarschuwingen die je kunt tegenkomen tijdens de invoer voor het centraal stembureau.
+Dit zijn alle foutmeldingen en waarschuwingen die je kan tegenkomen tijdens de invoer voor het centraal stembureau.
 
 ## Fouten
 

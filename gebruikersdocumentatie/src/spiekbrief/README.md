@@ -14,4 +14,4 @@ In dit document lees je:
 - hoe je de sneltoetsen voor navigatie gebruikt;
 - welke fouten en waarschuwingen je kan tegenkomen en wat je daarmee moet doen;
 - hoe je een tweede invoer doet;
-- hoe je de invoer kunt pauzeren.
+- hoe je de invoer kan pauzeren.

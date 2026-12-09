@@ -1,6 +1,6 @@
 # Codes van fouten en waarschuwingen
 
-Dit is een overzicht van fouten en waarschuwingen die je tijdens de invoer kunt tegenkomen in Abacus en wat je kunt doen als invoerder en coördinator.
+Dit is een overzicht van fouten en waarschuwingen die je tijdens de invoer kan tegenkomen in Abacus en wat je kan doen als invoerder en coördinator.
 
 ## Definities
 

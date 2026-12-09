@@ -1,6 +1,6 @@
 # Gemeentelijk stembureau - Centrale stemopneming (CSO)
 
-Dit zijn alle foutmeldingen en waarschuwingen die je kunt tegenkomen tijdens de invoer voor het gemeentelijk stembureau in gemeentes met centrale stemopneming (CSO).
+Dit zijn alle foutmeldingen en waarschuwingen die je kan tegenkomen tijdens de invoer voor het gemeentelijk stembureau in gemeentes met centrale stemopneming (CSO).
 
 ## Fouten
 

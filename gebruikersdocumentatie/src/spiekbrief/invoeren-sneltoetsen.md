@@ -1,6 +1,6 @@
 # Invoeren en sneltoetsen
 
-Met het toetsenbord kun je snel door Abacus navigeren. Hiervoor gebruik je de volgende sneltoetsen:
+Met het toetsenbord kan je snel door Abacus navigeren. Hiervoor gebruik je de volgende sneltoetsen:
 
 - Volgende veld: druk op `tab ↹`, `pijl omlaag ↓` of `enter ⏎` ga je naar het volgende veld.
 - Vinkje aan- of uitzetten: druk op de spatiebalk.
@@ -11,5 +11,5 @@ Met het toetsenbord kun je snel door Abacus navigeren. Hiervoor gebruik je de vo
 
 Tips:
 
-- Je hoeft geen nullen in te voeren. Als je een veld leeg laat, wordt dat gezien als een nul. Je kunt direct met `tab ↹` naar het volgende veld gaan.
-- Op het proces-verbaal staan ook velden voor het subtotaal van elke kolom. Deze kun je negeren.
+- Je hoeft geen nullen in te voeren. Als je een veld leeg laat, wordt dat gezien als een nul. Je kan direct met `tab ↹` naar het volgende veld gaan.
+- Op het proces-verbaal staan ook velden voor het subtotaal van elke kolom. Deze kan je negeren.
