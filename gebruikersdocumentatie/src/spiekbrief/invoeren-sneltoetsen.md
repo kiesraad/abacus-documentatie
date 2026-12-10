@@ -12,4 +12,4 @@ Met het toetsenbord kan je snel door Abacus navigeren. Hiervoor gebruik je de vo
 Tips:
 
 - Je hoeft geen nullen in te voeren. Als je een veld leeg laat, wordt dat gezien als een nul. Je kan direct met `tab ↹` naar het volgende veld gaan.
-- Op het proces-verbaal staan ook velden voor het subtotaal van elke kolom. Deze kan je negeren.
+- Op het proces-verbaal staan ook velden voor het subtotaal van elke kolom. Deze neem je niet over.
