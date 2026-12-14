@@ -354,7 +354,7 @@ Veld markeren: foutmelding op 3.3.1 (CSO) of 2.3.1 (DSO, NBSB) "Vergelijk D en H
 
 #### F.303 "Vergelijk D&H": (Als checkbox H<D is aangevinkt) `H>=D`
 
-> Invoerder (GSB CSO, GSB DSO), NBSB: **Controleer je antwoorden** (F.303)
+> Invoerder (GSB CSO, GSB DSO, NBSB): **Controleer je antwoorden** (F.303)
 
 > Coördinator (GSB CSO, NBSB): **Het getal dat is ingevuld bij H is niet kleiner dan D** (F.303)
 
@@ -414,7 +414,7 @@ Veld markeren: I
 
 #### F.307 (Als H > D) J is ingevuld
 
-> Invoerder (GSB CSO, GSB DSO), NBSB: **Controleer je antwoorden** (F.307)
+> Invoerder (GSB CSO, GSB DSO, NBSB): **Controleer je antwoorden** (F.307)
 
 > Coördinator (GSB CSO): **Controleer of I en J verwisseld zijn** (F.307)
 > - Herstel de fout door op papier het verschil op de juiste plek in te (laten) vullen.
@@ -465,7 +465,7 @@ Veld markeren: J
 > - Hertel dan de stembiljetten en het aantal toegelaten kiezers. Hertel tot de fout gevonden is, of alles één keer herteld is.
 > - Vul nieuwe telresultaten op het corrigendum in.
 
-> Coördinator (GSB NBSB): **Controleer of I en J verwisseld zijn** (F.309)  
+> Coördinator (NBSB): **Controleer of I en J verwisseld zijn** (F.309)  
 > TODO: Handelingsperspectief coordinator NBSB
 
 Veld markeren: I, J
@@ -656,7 +656,7 @@ Geen checks.
 
 ### Checks voor totalen (reeks W.2xx)
 
-| code  | check | GSB CSO | GSB DSO | NBSB, HSB | CSB |
+| code  | check | GSB CSO | GSB DSO | NBSB | HSB | CSB |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | :-----: | :-----: | :--: | :-: | :-: |
 | W.201 | Aantal blanco stemmen is groter dan of gelijk aan 3% van het totaal aantal uitgebrachte stemmen| X | X | X |   |   |
 | W.202 | Aantal ongeldige stemmen is groter dan of gelijk aan 3% van het totaal aantal uitgebrachte stemmen| X | X | X |   |   |
