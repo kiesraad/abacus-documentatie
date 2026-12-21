@@ -26,7 +26,7 @@ Dit zijn alle foutmeldingen en waarschuwingen die je kan tegenkomen tijdens de i
 > Coördinator: **De tweede vraag moet overgeslagen worden**  
 > Als er geen extra onderzoek is gedaan, mag alleen de eerste vraag beantwoord worden.
 
-### F.104 *Extra onderzoek B1-1*: er zijn meerdere antwoorden gegeven op 1 van de vragen
+### F.104: *Extra onderzoek B1-1*: er zijn meerdere antwoorden gegeven op 1 van de vragen
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -291,7 +291,7 @@ Dit zijn alle foutmeldingen en waarschuwingen die je kan tegenkomen tijdens de i
 > - Hertel de ongeldige stemmen of geef een verklaring voor het hoge aantal.
 > - Geef in elk geval aan wat je hebt gedaan in het proces-verbaal van het GSB (rubriek 1.2).
 
-### W.203: Het verschil tussen het totaal aantal toegelaten kiezers en het totaal aantal uitgebrachte stemmen is groter dan of gelijk aan 2% en groter dan of gelijk aan 15
+### W.203: Het verschil tussen het totaal aantal toegelaten kiezers en het totaal aantal uitgebrachte stemmen is groter dan of gelijk aan 2% of groter dan of gelijk aan 15
 
 <i class="fa-solid fa-eye"></i> *Gemarkeerde velden: D en H*
 
