@@ -14,7 +14,7 @@ Windows/Linux:
 
 Gebruik een recente en ondersteunde versie van:
 
-- Windows 11, Windows server 2022
+- Windows 11, Windows Server 2022
 - Linux: Ubuntu 24.04 LTS
 
 MacOS wordt niet ondersteund.
