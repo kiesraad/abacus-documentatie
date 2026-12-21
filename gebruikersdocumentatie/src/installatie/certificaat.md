@@ -90,7 +90,7 @@ openssl x509 -in ca.crt -noout -fingerprint -sha256
 En met deze opdracht vind je de vingerafdruk in het servicelog:
 
 ```
-sudo journalctl -I -u abacus.service
+sudo journalctl -u abacus.service
 ```
 
 ## Certificaat installeren in de browser
