@@ -72,7 +72,7 @@ Dit zijn alle foutmeldingen en waarschuwingen tijdens de invoer voor het gemeent
 >
 > - Herstel de fout door op papier de juiste optie(s) aan te (laten) vinken.
 
-### F.135 *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina 'controles en correcties' is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is de vraag *Op verzoek van het centraal stembureau* ingevuld
+### F.135: *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina 'controles en correcties' is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is de vraag *Op verzoek van het centraal stembureau* ingevuld
 
 > Invoerder: **Controleer je antwoorden**
 
