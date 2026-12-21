@@ -358,7 +358,7 @@ Dit zijn alle foutmeldingen en waarschuwingen tijdens de invoer voor het gemeent
 > - Hertel de ongeldige stemmen of geef een verklaring voor het hoge aantal.
 > - Geef in elk geval aan wat je hebt gedaan in het proces-verbaal van het GSB (rubriek 1.2).
 
-### W.203: Het verschil tussen het totaal aantal toegelaten kiezers en het totaal aantal uitgebrachte stemmen is groter dan of gelijk aan 2% en groter dan of gelijk aan 15
+### W.203: Het verschil tussen het totaal aantal toegelaten kiezers en het totaal aantal uitgebrachte stemmen is groter dan of gelijk aan 2% of groter dan of gelijk aan 15
 
 <i class="fa-solid fa-eye"></i> *Gemarkeerde velden: D en H*
 
