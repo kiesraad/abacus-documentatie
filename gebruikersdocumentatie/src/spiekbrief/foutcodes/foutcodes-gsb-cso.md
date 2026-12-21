@@ -26,7 +26,7 @@ Dit zijn alle foutmeldingen en waarschuwingen die je kan tegenkomen tijdens de i
 > Coördinator: **De tweede vraag moet overgeslagen worden**  
 > Als er geen extra onderzoek is gedaan, mag alleen de eerste vraag beantwoord worden.
 
-### F.104 *Extra onderzoek B1-1*: er zijn meerdere antwoorden gegeven op 1 van de vragen
+### F.104: *Extra onderzoek B1-1*: er zijn meerdere antwoorden gegeven op 1 van de vragen
 
 > Invoerder: **Controleer je antwoorden**
 
