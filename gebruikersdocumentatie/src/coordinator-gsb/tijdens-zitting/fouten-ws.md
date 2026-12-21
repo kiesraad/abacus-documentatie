@@ -4,7 +4,7 @@ Tijdens de invoer kunnen de invoerders te maken hebben met fouten of waarschuwin
 
 Een **waarschuwing** wijst op een opmerkelijke uitkomst in het papieren proces-verbaal. Dit betekent niet per definitie dat je iets moet aanpassen. De uitslag kan nog steeds correct zijn, maar het is wel goed om dit te onderzoeken.
 
-Een **fout** wijst op fouten in het papieren proces-verbaal of een invoerfout. Het proces-verbaal kan worden gecontroleerd door de leden van het gemeentelijk stembureau. Bevat het papieren proces-verbaal fouten die meteen kunnen worden opgelost door een lid van het gemeentelijk stembureau? Bewaar dan de invoer en laat correcties invoeren door de invoerder. Kunnen de fouten alleen kunnen worden opgelost met een (gedeeltelijke) hertelling of is de oorspronkelijke invoerder niet meer aanwezig? Laat het stembureau dan opnieuw invoeren.
+Een **fout** wijst op fouten in het papieren proces-verbaal of een invoerfout. Het proces-verbaal kan worden gecontroleerd door de leden van het gemeentelijk stembureau. Bevat het papieren proces-verbaal fouten die meteen kunnen worden opgelost door een lid van het gemeentelijk stembureau? Bewaar dan de invoer en laat correcties invoeren door de invoerder. Kunnen de fouten alleen worden opgelost met een (gedeeltelijke) hertelling of is de oorspronkelijke invoerder niet meer aanwezig? Laat het stembureau dan opnieuw invoeren.
 
 > <i class="fa-solid fa-circle-exclamation"></i> **Let op**  
 > Heeft de invoerder een invoerfout gemaakt, maar klopt het papieren proces-verbaal wel? Laat de invoerder dan de invoer herstellen.
