@@ -27,7 +27,7 @@ Dit zijn alle foutmeldingen en waarschuwingen tijdens de invoer voor het gemeent
 > - Zorg dat een correct ingevuld inlegvel wordt toegevoegd.
 > - Geef daarna de invoer terug aan de invoerder zodat deze vraag opnieuw beantwoord kan worden.
 
-### F.131: *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina 'controles en correcties' is aanwezig' aangevinkt, en op de pagina *Controles en correcties* zijn onder *Op eigen initiatief van het gemeentelijk stembureau* één of beide vragen niet beantwoord
+### F.131: *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina "controles en correcties" is aanwezig' aangevinkt, en op de pagina *Controles en correcties* zijn onder *Op eigen initiatief van het gemeentelijk stembureau* één of beide vragen niet beantwoord
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -36,7 +36,7 @@ Dit zijn alle foutmeldingen en waarschuwingen tijdens de invoer voor het gemeent
 > - Zorg dat het inlegvel volledig is ingevuld.
 > - Geef daarna de invoer terug aan de invoerder zodat deze vraag opnieuw beantwoord kan worden.
 
-### F.132: *Controles en correcties*: op de pagina *Over het proces-verbaal* zijn de opties 'Ja, ik heb twee documenten (een proces-verbaal en een corrigendum)' en 'Ja, de pagina 'controles en correcties' is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is onder *Op eigen initiatief van het gemeentelijk stembureau* de optie 'Nee, de oorspronkelijke telresultaten waren correct' aangevinkt
+### F.132: *Controles en correcties*: op de pagina *Over het proces-verbaal* zijn de opties 'Ja, ik heb twee documenten (een proces-verbaal en een corrigendum)' en 'Ja, de pagina "controles en correcties" is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is onder *Op eigen initiatief van het gemeentelijk stembureau* de optie 'Nee, de oorspronkelijke telresultaten waren correct' aangevinkt
 
 > Invoerder: **Controleer je antwoorden**  
 > Er is een corrigendum, maar er zijn volgens de antwoorden op het inlegvel 'controles en correcties' geen gecorrigeerde telresultaten.
@@ -50,7 +50,7 @@ Dit zijn alle foutmeldingen en waarschuwingen tijdens de invoer voor het gemeent
 > - Verwijder het corrigendum, of geef op het inlegvel aan dat er wel gecorrigeerde telresultaten zijn.
 > - Geef daarna de invoer terug aan de invoerder.
 
-### F.133: *Controles en correcties*: op de pagina *Over het proces-verbaal* zijn de opties 'Nee, ik heb één document (alleen een proces-verbaal)' en 'Ja, de pagina 'controles en correcties' is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is onder *Op eigen initiatief van het gemeentelijk stembureau* de optie 'Ja, er zijn gecorrigeerde telresultaten' aangevinkt
+### F.133: *Controles en correcties*: op de pagina *Over het proces-verbaal* zijn de opties 'Nee, ik heb één document (alleen een proces-verbaal)' en 'Ja, de pagina "controles en correcties" is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is onder *Op eigen initiatief van het gemeentelijk stembureau* de optie 'Ja, er zijn gecorrigeerde telresultaten' aangevinkt
 
 > Invoerder: **Controleer je antwoorden**  
 > Er is geen corrigendum, maar er zijn volgens de antwoorden op het inlegvel 'controles en correcties' wel gecorrigeerde telresultaten.
@@ -64,7 +64,7 @@ Dit zijn alle foutmeldingen en waarschuwingen tijdens de invoer voor het gemeent
 > - Voeg het correcte corrigendum toe, of geef op het inlegvel aan dat er geen gecorrigeerde telresultaten zijn.
 > - Geef daarna de invoer terug aan de invoerder.
 
-### F.134: *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina 'controles en correcties' is aanwezig' aangevinkt, en op de pagina *Controles en correcties - Op eigen initiatief van het gemeentelijk stembureau* is er meer dan 1 antwoord gegeven op de vraag 'Zijn er gecorrigeerde telresultaten?'
+### F.134: *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina "controles en correcties" is aanwezig' aangevinkt, en op de pagina *Controles en correcties - Op eigen initiatief van het gemeentelijk stembureau* is er meer dan 1 antwoord gegeven op de vraag 'Zijn er gecorrigeerde telresultaten?'
 
 > Invoerder: **Controleer je antwoorden**
 
@@ -72,7 +72,7 @@ Dit zijn alle foutmeldingen en waarschuwingen tijdens de invoer voor het gemeent
 >
 > - Herstel de fout door op papier de juiste optie(s) aan te (laten) vinken.
 
-### F.135: *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina 'controles en correcties' is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is de vraag *Op verzoek van het centraal stembureau* ingevuld
+### F.135: *Controles en correcties*: op de pagina *Over het proces-verbaal* is de optie 'Ja, de pagina "controles en correcties" is aanwezig' aangevinkt, en op de pagina *Controles en correcties* is de vraag *Op verzoek van het centraal stembureau* ingevuld
 
 > Invoerder: **Controleer je antwoorden**
 
